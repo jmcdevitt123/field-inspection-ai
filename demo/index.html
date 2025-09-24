@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Inspection & Reporting Assistant</title>
+    <script type="module" crossorigin src="/assets/index-OAGtyukh.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BcB3vzWK.css">
+
+    <!-- ADD: lightweight styles for the “Back to Landing” button -->
+    <style>
+      .back-home {
+        position: fixed;
+        top: 14px;
+        left: 14px;
+        z-index: 2147483647; /* stay above app UI */
+        display: inline-flex;
+        gap: 8px;
+        align-items: center;
+        padding: 10px 14px;
+        border-radius: 12px;
+        text-decoration: none;
+        background: rgba(10, 14, 25, 0.85);
+        border: 1px solid rgba(255,255,255,0.12);
+        color: #e7eaf6;
+        font: 500 14px/1 system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+        backdrop-filter: saturate(140%) blur(8px);
+        -webkit-backdrop-filter: saturate(140%) blur(8px);
+        transition: transform .15s ease, opacity .15s ease;
+      }
+      .back-home:hover { transform: translateY(-1px); opacity: .95; }
+      .back-home svg { width: 16px; height: 16px; opacity: .9; }
+      @media (max-width: 480px){
+        .back-home { top: 10px; left: 10px; padding: 8px 12px; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ADD: Back to Landing button (link to your landing page at site root) -->
+    <a class="back-home" href="/" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Back to Home Page
+    </a>
+    <!-- at top of /demo/index.html body, before #root -->
+<script type="module">
+  // If Stripe redirected here with a session_id, exchange it and set cookie:
+  const params = new URLSearchParams(location.search);
+  const sid = params.get("session_id");
+  if (sid) {
+    // This sets the fia_session cookie, then redirects back to /demo/ cleanly
+    location.replace(`https://api.fieldinspectionai.com/session/complete?session_id=${encodeURIComponent(sid)}`);
+  }
+</script>
+
+<script type="module">
+  // Lightweight gate: check we have a cookie (you could call /auth/me instead)
+  const hasCookie = document.cookie.split("; ").some(c => c.startsWith("fia_session="));
+  if (!hasCookie) {
+    // Not logged in; send to landing CTA
+    location.href = "https://fieldinspectionai.com/#cta";
+  }
+</script>
+
+
+    <div id="root"></div>
+
+    <!-- (Optional) If your landing lives somewhere else, e.g. /landing/ or another domain:
+         Change href="/" above to href="/landing/" or href="https://fieldinspectionai.com/" -->
+  </body>
+  
+</html>
+

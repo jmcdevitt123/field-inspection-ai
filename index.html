@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Field Inspection AI — Transform Inspections with AI</title>
+  <meta name="description" content="AI-powered inspection assistant that converts photos, videos, and voice notes into polished, compliance-ready reports.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preload" href="assets/styles.css" as="style">
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Field Inspection AI — Transform Inspections with AI">
+  <meta property="og:description" content="Capture. Comment. Auto-Report. The fastest way to produce inspection reports.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fieldinspectionai.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>
+    // Optional: theme toggle support stub (no flash)
+    (function(){
+      const theme = localStorage.getItem('theme');
+      if(theme==='dark'){ document.documentElement.classList.add('dark'); }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Field Inspection AI">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7aa2ff"/>
+              <stop offset="1" stop-color="#a67aff"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#g)"/>
+          <path d="M7 13l3 3 7-7" stroke="#0b1020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Field Inspection AI</span>
+      </a>
+
+      <nav class="links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="actions">
+        <!-- Set this href to your demo path. Default: /demo/ -->
+        <a class="btn ghost" href="/demo/">Demo</a>
+        <a class="btn primary" href="#cta">Get Started</a>
+        <button class="mobile-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#features" onclick="toggleMenu()">Features</a>
+      <a href="#how" onclick="toggleMenu()">How it works</a>
+      <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+      <a href="#faq" onclick="toggleMenu()">FAQ</a>
+      <a class="btn primary" href="#cta" onclick="toggleMenu()">Get Started</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Transform inspections with AI</h1>
+          <p class="sub">Capture photos & voice notes on site. Get a polished, compliance-ready report in minutes—automatically.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#cta">Start free trial</a>
+            <!-- Update this link if your demo lives somewhere else -->
+            <a class="btn ghost" href="/demo/">View the Demo</a>
+          </div>
+          <div class="trust">
+            <span class="pill">No credit card • 14-day trial</span>
+            <span class="pill">SOC2-ready workflows</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="mockup" role="img" aria-label="Report preview mockup">
+            <div class="bar"><span></span><span></span><span></span></div>
+            <div class="screen">
+<pre>
+Boiler Room — East Plant
+• Corrosion observed at Valve 3 (see Fig. 1)
+• Insulation missing along 2m section
+• Recommend replacement within 30 days
+</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Everything you need for fast, consistent inspections</h2>
+        <div class="grid features">
+          <div class="card">
+            <h3>Voice → Structured Notes</h3>
+            <p>Hands-free capture with automatic transcription, labeling, and sectioning.</p>
+          </div>
+          <div class="card">
+            <h3>Auto-Reports</h3>
+            <p>Generate branded PDF/Word reports with executive summary, findings & actions.</p>
+          </div>
+          <div class="card">
+            <h3>Photo Tagging</h3>
+            <p>Link images to observations and auto-caption with on-device AI.</p>
+          </div>
+          <div class="card">
+            <h3>Templates for Any Industry</h3>
+            <p>OSHA safety, HVAC, construction, fleet, facilities—fully customizable.</p>
+          </div>
+          <div class="card">
+            <h3>Offline-first</h3>
+            <p>Capture anywhere; sync when you’re back online.</p>
+          </div>
+          <div class="card">
+            <h3>Integrations</h3>
+            <p>One-click export to SharePoint, Drive, or email to clients.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Capture</strong> photos, video, and voice notes in the field.</li>
+          <li><strong>Organize</strong> with AI: we label observations, issues, and actions.</li>
+          <li><strong>Deliver</strong> polished reports with your logo and branding.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2>Simple, transparent pricing</h2>
+        <div class="pricing">
+          <div class="tier">
+            <h3>Starter</h3>
+            <div class="price">$49<span>/mo</span></div>
+            <ul>
+              <li>Up to 50 reports</li>
+              <li>Basic templates</li>
+              <li>Email export</li>
+            </ul>
+            <a class="btn primary" href="#cta">Start free</a>
+          </div>
+
+          <div class="tier tier--pro">
+            <h3>Pro</h3>
+            <div class="price">$149<span>/mo</span></div>
+            <ul>
+              <li>Unlimited reports</li>
+              <li>Branding & custom templates</li>
+              <li>SharePoint/Drive export</li>
+            </ul>
+            <a class="btn primary" href="#cta">Start free</a>
+          </div>
+
+          <div class="tier">
+            <h3>Enterprise</h3>
+            <div class="price">Let’s talk</div>
+            <ul>
+              <li>SAML/SSO</li>
+              <li>Custom workflows</li>
+              <li>Admin controls</li>
+            </ul>
+            <a class="btn ghost" href="mailto:sales@fieldinspectionai.com">Contact sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Will this work for my industry?</summary>
+          <p>Yes—use one of our templates or bring your own. You can create sections, checklists, and terminology specific to your domain.</p>
+        </details>
+        <details>
+          <summary>Can I export to PDF/Word?</summary>
+          <p>Yes—reports export to PDF and docx. You can also send via email or push to Drive/SharePoint.</p>
+        </details>
+        <details>
+          <summary>Do you support teams?</summary>
+          <p>Pro plans include multi-user teams with role-based access. Enterprise adds SSO and admin controls.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="container cta-inner">
+        <h2>Start your 14-day free trial</h2>
+        <p>No credit card required. Cancel anytime.</p>
+        <!-- Replace action with your actual endpoint (Formspree, backend, etc.) -->
+        <form class="cta-form" action="https://formspree.io/f/your-id" method="POST">
+          <input type="email" name="email" placeholder="Work email" required>
+          <button class="btn primary" type="submit">Get invite</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <span>© <span id="year"></span> Field Inspection AI</span>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="mailto:support@fieldinspectionai.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" type="module"></script>
+
+  <!-- JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Field Inspection AI",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {"@type":"Offer","price":"49","priceCurrency":"USD"}
+  }
+  </script>
+  <!-- In landing index.html -->
+<script src="https://js.stripe.com/v3"></script>
+<script type="module">
+  const stripe = Stripe("pk_live_or_test_xxx"); // your Stripe publishable key
+  document.querySelectorAll('a.btn.primary[href="#cta"], a.btn.primary[href="#start-free"]').forEach(btn => {
+    btn.addEventListener('click', async (e) => {
+      e.preventDefault();
+      const resp = await fetch("https://api.fieldinspectionai.com/create-checkout-session", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          plan: "pro-monthly",         // optional: which plan
+          // optionally pass email you captured in the form:
+          // email: document.querySelector('input[name="email"]')?.value
+        })
+      });
+      const { id } = await resp.json(); // session id
+      stripe.redirectToCheckout({ sessionId: id });
+    });
+  });
+</script>
+
+</body>
+</html>
